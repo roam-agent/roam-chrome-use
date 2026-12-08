@@ -1,0 +1,40 @@
+{
+  "name": "roam-chrome-use",
+  "version": "0.1.0",
+  "description": "Attach Chrome via CDP inside roam: configure the Chrome data dir and CDP port, then list, create, close and switch tabs from a /chrome-use command or model tools.",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "roam-extension",
+    "chrome",
+    "cdp",
+    "browser"
+  ],
+  "license": "MIT",
+  "main": "extensions/chrome-use.ts",
+  "pi": {
+    "extensions": [
+      "./extensions/chrome-use.ts"
+    ]
+  },
+  "files": [
+    "extensions",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.19"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "typescript": "^5"
+  }
+}
